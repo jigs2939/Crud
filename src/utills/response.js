@@ -7,5 +7,5 @@ const sendResponse = (res, statusCode, success, message, data) => {
 };
 
 module.exports= {
-    sendResponse
+     sendResponse  
 };
